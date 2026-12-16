@@ -1,0 +1,9 @@
+{
+  "name": "xray-vless-ws",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Xray VLESS over WebSocket, configured by environment variables",
+  "main": "index.js",
+  "scripts": { "start": "node index.js" },
+  "engines": { "node": ">=18" }
+}
